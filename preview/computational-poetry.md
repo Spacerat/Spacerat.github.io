@@ -11,7 +11,7 @@ A few days ago I went to a [computational poetry workshop](https://luma.com/go4c
 
 ## What is computational poetry?
 
-The definition I vaguely remembered and internalized was, honestly, somewhat tautological: computation as part of poetry. It's pretty general, but I think it needs to be. What is computation? What is poetry?
+The definition I remembered and internalized was somewhat tautological: computation as part of poetry. It's pretty general, but I think it needs to be. What is computation? What is poetry?
 
 If you went with a definition like "it has to be generated text", then you can't include the first example we were given: [36 Views of the Sea, by Katy Gero](https://thenewriverjournal.org/katy-gero/). Nothing is generated here, but instead Katy Gero uses an interactive pictogram chart to show that her poems are anagrams -- rearrangements of the same letters.
 
@@ -21,9 +21,11 @@ If I animated some fireworks next to a poem about New Year's Eve, would that be 
 
 The interactive element is cool, but I think the computation and poetry here is also in the process (computation) and presentation (poetry) of counting and arranging the letters themselves. The pictogram with lines connecting to letters on each side _is the poetry_, and perhaps it would still be computational poetry even if you printed it out and lost the hover interaction.
 
+So where is the line drawn? Do modern computers have to be involved at all?
+
 ## 4th century computers
 
-The idea of printing it out brings me to another example we were shown: the [Star Gauge](https://en.wikipedia.org/wiki/Star_Gauge). This piece of wizardry by 4th century poet Su Hui is a grid of 841 Chinese characters that can be read in various ways - backward, forward, diagonally, around the outside and in the inner grids - to extract around 3,000 poems. Incredible mental computation must have been required to generate this, and the reader certainly has to do some computation if they want to extract poems, yet there is no CPU to be found.
+Here's another example we were shown: the [Star Gauge](https://en.wikipedia.org/wiki/Star_Gauge). This piece of wizardry by 4th century poet Su Hui is a grid of 841 Chinese characters that can be read in various ways - backward, forward, diagonally, around the outside and in the inner grids - to extract around 3,000 poems. Incredible mental computation must have been required to generate this, and the reader certainly has to do some computation if they want to extract poems, yet there is no CPU to be found.
 
 <div class="star-gauge">
 
@@ -37,7 +39,7 @@ Is this computational poetry? I'd like to think so. That seems like the poetic a
 
 ## Computing my first poem
 
-These poems are examples of following rules (computation) such as "it must work backwards" or "they must share letters" to generate artisanal text (poetry). When Shakespeare wrote sonnets, 14 lines of iambic pentameter, was he doing computational poetry? Probably not, but would it have been if I picked his verbs from a list using a dice? What if he gave you the instructions to do that yourself in a book?
+These poems are examples of following rules (computation) such as "it must work backwards" or "they must share letters", to generate artisanal text (poetry). When Shakespeare wrote sonnets, was he doing computational poetry by sticking to 14 lines of iambic pentameter? Probably not, but would it have been if I shuffled his available verbs for him using a deck of cards? What if he gave _you_ the instructions to do that yourself? What if he gave those instructions to a computer?
 
 Our first exercise in the class was to come up with rules, and pass them to our neighbors to write a poem in the space of about three minutes. I was passed "one-syllable words only" and I think that the reduction of 'search space' in combination with "write a poem in three minutes" was definitely a blessing!
 
@@ -48,13 +50,11 @@ And so, here is my one-syllable poem; the first poem I have written since I wrot
 > I watch the clock, it ticks by fast,<br>
 > When they are gone, I will last.
 
-I'm going to say, this probably isn't computational poetry, and I'd say the same of Shakespeare's sonnets. I have a philosophy in life that just because you can't draw a line, it doesn't mean you can't spot something on one side or the other.
-
-Since I'm terrible at keeping secrets though, and wouldn't want anyone to miss it: spoiler alert if you've not already thought about what my poem is about, it is computational poetry in an entirely different sense: it is about a computer. Oh, the irony!
+I'm going to say this probably isn't computational poetry (although it's about a computer - haha!), and I'd say the same of Shakespeare's sonnets. I believe that just because you can't draw a bright line, it doesn't mean you can't spot something on one side or the other.
 
 ## Generating text
 
-The final example I'll show from the class is [Crush Choreography, by Rory Green](https://thehtml.review/03/crush-choreography/). This I think is what you'd most expect to see at a Computational Poetry workshop. We're generating text, it's aleatoric, we're presenting it a little graphically, there's still human creativity. At each step, the reader is presented with two options:
+The final example I'll show from the class is [Crush Choreography, by Rory Green](https://thehtml.review/03/crush-choreography/). This I think is what you'd most expect to see at a computational poetry workshop. We're generating text, it's aleatoric, we're presenting it a little graphically, there's still human creativity. At each step, the reader is presented with two options:
 
 - if i _verb_ you _subject_
 - if you _verb_ my _subject_
@@ -89,57 +89,23 @@ Since this post seems to have such a high density of me asking questions and not
 
 ## My computational poem
 
-The main "hands on" section of this class was an introduction to [RiTa](https://rednoise.org/rita/). RiTa is a text generation library for JavaScript, Java and Python.
-
-I think the easiest thing to do here is learn by example, so without further ado, here's what I put together:
-
 <script src="https://unpkg.com/rita@4.1.0/dist/rita.min.js"
         integrity="sha384-hQAgzqaobbV3oAgWIl78xbdxmnFLUk47ygCSYt7Jg0cZ4qXTj4nns2tG1DVKT6c0"
         crossorigin="anonymous"></script>
 
-<script>
-  function wantedPoem() {
-    let verbed, subject, how;
+The main "hands on" section of this class was an introduction to [RiTa](https://rednoise.org/rita/). RiTa is a text generation library for JavaScript, Java and Python.
 
-    while (!verbed || !subject || !how) {
-      verbed = RiTa.randomWord({pos: "vbd"})
-      subject = RiTa.soundsLikeSync(verbed, {pos: "nn", limit: 1, shuffle: true})[0]
-      how = RiTa.soundsLikeSync(subject, {pos: "rb", limit: 100, shuffle: true}).find(x => x.endsWith("ly"))
-    }
+RiTa is lots of fun!
 
-    let rules = {
-      start: "Wanted $wantedHow\n\n$firstName $lastName\n\n$crime\n\n$considered\n\nReward: \\$$reward",
-      firstName: "[Jack | Billy | Jesse | Hank | Wyatt | Silas | Cole | Eli | Buck | Frank]",
-      lastName: "[Morgan | Cassidy | Dalton | McGraw | Blackwood | Callahan | Boone | Graves | Sawyer | Eastwood]",
-      wantedHow: "[dead or alive | alive | for questioning]",
-      considered: "Considered [very | extremely | somewhat | quite] $consideredWhat.",
-      consideredWhat: RiTa.randomWord({pos: "jj"}),
-      crime: "$verbed.cap() $subject $how",
-      verbed: verbed,
-      subject: subject,
-      how: how,
-      reward: Math.random()
-    };
+<span class="evalBlock">
+  Math.random()
+</span>
 
-    return RiTa.grammar(rules).expand();
-  }
-  function setWantedPoem() {
-    document.getElementById('wanted-poem').textContent = wantedPoem()
-  }
-</script>
-
-<pre id="wanted-poem">
-
-</pre>
-
-<button onclick="setWantedPoem();">Again</button>
-
-<script>setWantedPoem()</script>
-
-And here's the source. If you can't read code, just read the comments in grey!
+I think the easiest thing to do here is learn by example, so without further ado, here's what I put together. If you can't read code, just read the comments in grey, or skip to the result!
 
 ```js
 // First we set up the crime...
+let verbed, subject, how;
 while (!verbed || !subject || !how) {
   // What did our criminal do?
   // Pick a random verb e.g. "Sweetened"
@@ -181,6 +147,8 @@ let rules = {
 
 return RiTa.grammar(rules).expand();
 ```
+
+{: .evalBlock}
 
 What do you think of my poem? Where exactly is the poetry here -- is there any? I encourage you to actually spend a minute playing with this and forming an opinion of your own, before reading on.
 
@@ -314,8 +282,47 @@ In the coming year, I plan to get the creative juices going again, and this was 
 
 [^0]: Lyrics are surely poetry. If I produce the music with a computer, is it computational poetry?
 
-[^1]: Guess what -- I don't even really like poetry that much!
-
 <script>
   document.querySelectorAll(".eval").forEach(el => el.textContent = eval(el.textContent));
+</script>
+
+<script>
+  // Show each .evalBlock's code as a code block, followed by its result.
+  // A fenced code block with {: .evalBlock} keeps its syntax highlighting.
+  document.querySelectorAll(".evalBlock").forEach((el) => {
+    const code = el.textContent.trim();
+
+    let block = el;
+    if (!el.querySelector("pre")) {
+      block = document.createElement("pre");
+      block.append(document.createElement("code"));
+      block.firstChild.textContent = code;
+      el.replaceWith(block);
+    }
+
+    const result = document.createElement("pre");
+    result.className = "evalResult";
+    const again = document.createElement("button");
+    again.textContent = "Again";
+
+    // A single expression shows its value; longer code shows what it returns
+    let fn;
+    try {
+      fn = new Function(`return (${code})`);
+    } catch {
+      fn = new Function(code);
+    }
+
+    function run() {
+      try {
+        result.textContent = fn();
+      } catch (error) {
+        result.textContent = error;
+      }
+    }
+
+    again.onclick = run;
+    run();
+    block.after(result, again);
+  });
 </script>

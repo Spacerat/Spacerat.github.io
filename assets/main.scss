@@ -81,6 +81,22 @@ blockquote.ai .chip {
     font-weight: 600;
 }
 
+// The output of an .evalBlock code block, inserted after it by the page's script
+.evalResult {
+    margin-top: -0.75em;
+    background: #fff;
+    border-style: dashed;
+}
+
+.evalResult + button {
+    margin-bottom: $spacing-unit / 2;
+}
+
+.evalResult::before {
+    content: "→ ";
+    color: $grey-color;
+}
+
 // Star Gauge: a 29x29 grid of characters. Rows never wrap; the font shrinks so
 // 29 full-width characters fit the screen (minus page padding) on phones.
 .star-gauge-grid {

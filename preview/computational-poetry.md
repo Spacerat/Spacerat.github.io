@@ -19,11 +19,11 @@ My initial reaction to this was, where do you draw the line? Isn't this just two
 
 If I animated some fireworks next to a poem about New Year's Eve, would that be computational poetry because computer animation is involved? I think not, since the text isn't participating at all.
 
-The interactive elemnt is cool, but I think the computation and poetry here is also in the process (computation) and presentation (poetry) of counting and arranging the letters themselves. The pictogram with lines connecting to letters on each side _is the poetry_, and perhaps it would still be computational poetry even if you printed it out and lost the hover interaction.
+The interactive element is cool, but I think the computation and poetry here is also in the process (computation) and presentation (poetry) of counting and arranging the letters themselves. The pictogram with lines connecting to letters on each side _is the poetry_, and perhaps it would still be computational poetry even if you printed it out and lost the hover interaction.
 
 ## 4th century computers
 
-The idea of printing it out brings me to another example we were shown: the [Star Gauge](https://en.wikipedia.org/wiki/Star_Gauge). This piece of wizardry by 4th century poet Su Hui is a grid of 841 Chinese characters that can be read in various ways - backward, forward, diagonally, around the outside and in the inner grids - to extract around 3,000 poems. Incredible mental computation must have been required to generate this, and the reader certain has to do some computation if they want to extract poems, yet there is no CPU to be found.
+The idea of printing it out brings me to another example we were shown: the [Star Gauge](https://en.wikipedia.org/wiki/Star_Gauge). This piece of wizardry by 4th century poet Su Hui is a grid of 841 Chinese characters that can be read in various ways - backward, forward, diagonally, around the outside and in the inner grids - to extract around 3,000 poems. Incredible mental computation must have been required to generate this, and the reader certainly has to do some computation if they want to extract poems, yet there is no CPU to be found.
 
 <div class="star-gauge">
 
@@ -37,9 +37,9 @@ Is this computational poetry? I'd like to think so. That seems like the poetic a
 
 ## Computing my first poem
 
-These poems are examples of following rules (computation) such as "it must work backwards" or "they must share letters" to generate artisanal text (poetry). When shakespeare wrote sonnets, 14 lines of iambic pentameter, was he doing computational poetry? Probably not, but would it have been if I picked his verbs from a list using a dice? What if he gave you the instructions to do that yourself in a book?
+These poems are examples of following rules (computation) such as "it must work backwards" or "they must share letters" to generate artisanal text (poetry). When Shakespeare wrote sonnets, 14 lines of iambic pentameter, was he doing computational poetry? Probably not, but would it have been if I picked his verbs from a list using a dice? What if he gave you the instructions to do that yourself in a book?
 
-Our first exercise in the class was to come up with rules, and pass them to our neighbors to write a poem in the space of about three minutes. I was passed "one syllable words only" and I think that the reduction of 'search space' in combination with "write a poem in three minutes" was definitely a blessing!
+Our first exercise in the class was to come up with rules, and pass them to our neighbors to write a poem in the space of about three minutes. I was passed "one-syllable words only" and I think that the reduction of 'search space' in combination with "write a poem in three minutes" was definitely a blessing!
 
 And so, here is my one-syllable poem; the first poem I have written since I wrote [Stuck Inside](https://soundcloud.com/joe-atkins-turkish/stuck-inside)[^0]:
 
@@ -48,7 +48,7 @@ And so, here is my one-syllable poem; the first poem I have written since I wrot
 > I watch the clock, it ticks by fast,<br>
 > When they are gone, I will last.
 
-I'm going to say, this probably isn't computational poetry, and I'd say the same of Shakespeare's sonnets. I have a philosphy in life that just because you can't draw a line, it doesn't mean you can't spot something on one side or the other.
+I'm going to say, this probably isn't computational poetry, and I'd say the same of Shakespeare's sonnets. I have a philosophy in life that just because you can't draw a line, it doesn't mean you can't spot something on one side or the other.
 
 Since I'm terrible at keeping secrets though, and wouldn't want anyone to miss it: spoiler alert if you've not already thought about what my poem is about, it is computational poetry in an entirely different sense: it is about a computer. Oh, the irony!
 
@@ -56,18 +56,18 @@ Since I'm terrible at keeping secrets though, and wouldn't want anyone to miss i
 
 The final example I'll show from the class is [Crush Choreography, by Rory Green](https://thehtml.review/03/crush-choreography/). This I think is what you'd most expect to see at a Computational Poetry workshop. We're generating text, it's aleatoric, we're presenting it a little graphically, there's still human creativity. At each step, the reader is presented with two options:
 
-- if I _verb_ you _subject_
+- if i _verb_ you _subject_
 - if you _verb_ my _subject_
 
 In the first 5 seconds of interacting with this, I wondered whether the choices were "pointlessly" random. But the verbs and subjects always relate in some way, and are clearly curated. Sometimes they're the same ("invited", "invited"), sometimes they're synonym-ish ("suggested", "shared").
 
-As you explore, you start to get a sense for what the full set of words is, what the author deemed to be related, the themes they were intested in exploring. There's a sense of exploring human nature and interaction:
+As you explore, you start to get a sense for what the full set of words is, what the author deemed to be related, the themes they were interested in exploring. There's a sense of exploring human nature and interaction:
 
 > if you mimicked my coldness <br>
 > if i shrugged your acknowledgement <br>
 > if you grasped my hair <br>
 
-The content is cute, a little thought provoking. The 'ending' even gave me a bit of a shiver (amplified, perhaps, by my cold November kitchen). It also made me think about _how it was made_, and I think that is certainly one clear marker of computational poetry.
+The content is cute, a little thought-provoking. The 'ending' even gave me a bit of a shiver (amplified, perhaps, by my cold November kitchen). It also made me think about _how it was made_, and I think that is certainly one clear marker of computational poetry.
 
 The great thing about the web is that it's usually easy to just jump straight to the answer and view the source! Here's the first few lines:
 
@@ -87,11 +87,11 @@ Since this post seems to have such a high density of me asking questions and not
 - The ink on the paper: maybe not?
 - If a person actually follows the rules to generate an example: yes!
 
-## Generating my text
+## My computational poem
 
-The main "hands on" section on fthis class was an introduction to [RiTa](https://rednoise.org/rita/). RiTa is a text generation library for Javascript, Java and Python.
+The main "hands on" section of this class was an introduction to [RiTa](https://rednoise.org/rita/). RiTa is a text generation library for JavaScript, Java and Python.
 
-I think easiest thing to do here is learn by example, so without further ado, here's what I put together:
+I think the easiest thing to do here is learn by example, so without further ado, here's what I put together:
 
 <script src="https://unpkg.com/rita@4.1.0/dist/rita.min.js"
         integrity="sha384-hQAgzqaobbV3oAgWIl78xbdxmnFLUk47ygCSYt7Jg0cZ4qXTj4nns2tG1DVKT6c0"
@@ -196,80 +196,126 @@ This one in particular clearly admonishes me for daring to think that I could ta
 
 It's fun, and has made me laugh. Poetry is text that can evoke emotion via form, so this must be poetry.
 
-But something about this feels empty to me. I didn't write these sentences. The poetry, for me, is in the choices I made and the choice here is just "words that sound similar". That's not that deep.
+But something about this feels empty to me. I didn't write these sentences. **The poetry, for me, is in the choices I made**, and the choice here is just "words that sound similar". That's not that deep.
 
 Art is in the eye of the beholder. In my eye, the reward is the real poetry:
 
 - <em> Reward: $<span class="eval">Math.random()</span></em>
 
-The reward breaks the fourth wall. It's raw _computer stuff_, a double-precision 64 bit IEEE-754 floating point number of dollars. It takes you out of the Wild West and into the circuit board.
+The reward breaks the fourth wall. It's raw _computer stuff_, a double-precision 64-bit IEEE-754 floating point number of dollars. It takes you out of the Wild West and into the circuit board.
 
 ## Obligatory AI section
 
-Somehow I have written this much text without once mentioning Large Language Models. This is particularly sinful in a post about _generating text with computers_. I shall now right that wrong.
+Somehow I have written this much text without once mentioning Large Language Models. This is particularly sinful in a post about _generating text with computers_.
 
-But first, the obligatory AI disclaimer:
+I shall now right that wrong, but first, the obligatory AI disclaimer.
 
-- **No prose in this blog post has been written by AI**, except...
-- The code presented _so far_ is also hand-written...
-  - _Except_, the list of names in the wanted poster --
-  - In the class, I had ChatGPT generate this.
+- The blog's prose is hand-written
+- The code for my poem above was also hand-written,
+  - ... Except, in the class, I had ChatGPT generate this.
   - Does that change your opinion of it? (it changes mine!)
+- I used AI for spell checking.
 
-And now the AI discussion. AI can obviously write poetry.
+So, AI can obviously write poetry. But is it valuable?
 
-Here is the result of me asking Claude to "write a short poem (four lines) about the content of my blog post so far":
+I asked Claude: "write a short poem (four lines) about the content of my blog post so far" and got this:
 
 <blockquote class="ai">
-<span class="chip">AI content</span><br>
+<span class="chip">AI generated</span><br>
 A silk grid read in every way it can,<br>
 a rule that cut my words to one short beat,<br>
 a die that picks the crime and then the man —<br>
 and the reward: a float, in dollars, neat.
 </blockquote>
-Look at that! It rhymes! The line about one syllable poems is an iambic pentameter containing only one-syllable words!
 
-Is it good? I don't know, I'm not a poetry expert[^1], but the act of creating it defintely felt soulless to me. I believe the only actual content here is the piece I wrote:
+Look at that! It rhymes! The line about one syllable poems is an iambic pentameter of one-syllable words!
+
+Is it good? I don't know, I'm not a poetry expert[^1], but the act of creating it definitely felt soulless. I believe the only actual content here is the piece I wrote:
 
 > write a short poem (four lines) about the content of my blog post so far
 
-And now another 2026-tech-blog-ism, where I say "my use of AI is legitimate, but yours -- imaginary AI poet -- is not!"
+I don't think I'm going to settle any debates in this post, but here are my hot takes:
 
-## Death of death of the author?
+- I could have generated 100 poems and chosen one. That's human labor, but it's curation, not writing.
+- I could have spent hours prompting - "make it funnier, make it longer, use limerick form" - but that's direction, not writing.
 
-I am not anti-AI. I recently went mini-golfing and saw that the score tracker had been built in [base-44](http://ugolf.base44.app/) and I say, good for them! Before AI, they'd probably not have achieved their digital score-tracking vision nearly as easily.
+Curation and direction are their own skills, their own kinds of value. They're not meaningless, but in my mind, "kinds of value" are not really interchangeable - you can spend 10 hours curating AI poems, and the result might be an interesting exercise in curation but the "human story element" of the artistic value of the writing itself is still ~zero.
 
-I use AI routinely in my current job a Software Engineer at a startup, and I've used it for hobby projects too. At work, I still exercise great discretion over the product, UI design and architecture of the system, and I'm still proud of the work I do, and the way it helps people. In the past, however, I would feel that each line of the code itself was **art**. I was proud of my elegant interfaces, safe abstractions, my neat little helpers, my useful comments. I do not feel that way about the AI code I produce. That's OK sometimes! I'm not sharing that code as art.
+## The soul of art
 
-And yet, I feel...
+As I said before, **the poetry is in the choices**. When you write you choose every word. When you paint, you perform every brush stroke.
 
-<!-- to discuss: friend who said that AI art makes no difference - I disagree! -->
+You don't need LLMs to produce soulless art. My first experiment when I got home was "fully random iambic pentameter". I wrote some of the code, then had Claude fix it up.
+
+<blockquote id="iambic-poem">generating...</blockquote>
+
+<button id="iambic-again" disabled>Again</button>
 
 <script>
-  document.querySelectorAll(".eval").forEach(el => el.textContent = eval(el.textContent));
+  {
+    // Making a poem takes a few seconds of dictionary searching, so it runs
+    // in a background worker to keep the page responsive
+    const poem = document.getElementById("iambic-poem");
+    const again = document.getElementById("iambic-again");
+    const worker = new Worker("/assets/js/poem-worker.js");
+
+    worker.onmessage = (event) => {
+      const lines = event.data;
+      poem.innerHTML = "";
+      if (lines) {
+        lines.forEach((line, i) => {
+          if (i) poem.append(document.createElement("br"));
+          poem.append(line);
+        });
+      } else {
+        poem.textContent = "Couldn't find a poem that fits this time. Try again!";
+      }
+      again.disabled = false;
+    };
+
+    function writePoem() {
+      again.disabled = true;
+      poem.textContent = "generating...";
+      worker.postMessage("write");
+    }
+
+    again.onclick = writePoem;
+    writePoem();
+  }
 </script>
 
-<!--
-Outline:
+Regardless of the amount of code written or not written by me here, I think the output is fairly soulless, since the idea is literally just "random rhyming iambic pentameter". Repeating the refrain from earlier, is this computational poetry? It's computational, and it's poetry shaped... but I think it's either bad poetry, or not poetry.
 
-- I went to a session about computational poetry
-- The basic premise was to learn about artistic text-generation (pre-LLMs)
-- We learned some history, it was cool, especially the Star Gague
-- Other examples were... interesting (see doc)
-- We started by coming up with simple rules for our neighbors and writing poems
-- I wrote my one syllable per word poem
-- Then the main event, RiTa
-- Here's what I built, and its output
-- This made me think more generally of nonlinear storytelling and e.g. Hades, which I know presents stories in a nonlinear order based on what's ready for you in the game
-- I imagined that this would be a DAG, but and asked Claude if this exists
-- It pointed out that it's not necessarily a DAG because something might depend on A _or_ B
-- It turns out the concept exists and is called Storylets
-- Could Storylets be used to write poetry?
+The examples we looked at and produced in our class involved exponentially more choice than this. The hand-written grammars, the presentation choices, the novel mechanisms - that's the poetry.
 
-  -->
+<blockquote class="note">
+<strong>AI for me but not for thee?</strong>
+<p>In my job as a software engineer I now use AI 100% of the time. Am I a hypocrite for discounting the value of would-be AI poets?</p>
+
+<p>I thought about writing a whole section on this, but I decided not to. I will simply say: I spend all day making choices, but the code I produce is no longer - line by line - the art it once was.</p>
+
+</blockquote>
+
+## Anyway: enjoying being creative
+
+With the topical AI philosophizing out of the way: why am I even writing about this?
+
+This class was a little jolt of creativity that energized me way more than I expected it to. It was fun to learn something, apply it immediately, write some code by hand again. Learning a little piece of history and speed-writing a poem on the spot tickled a creative little piece of my brain that I think has been languishing recently. It was a tiny, nostalgic grain of _scholarship_.
+
+In the coming year, I plan to get the creative juices going again, and this was a good little kick in the backside to get me started. It has reminded me how it feels to start and finsh creative endevours, and get them out into the world. Thanks computational poetry!
+
+## P.S. Other relevant concepts
+
+- In Supergiant's game _Hades_, each bit of the game unlocks some new piece of text. It turns out some people call this idea [storylets](https://wildwinter.medium.com/storylets-explained-ff5a24842bd9). This was the first thing I thought of after the class!
+- [SciGen](https://pdos.csail.mit.edu/archive/scigen/) -- scientific papers generated with context free grammars -- sure feels like computational poetry!
+- Could you evolve a poem with evolutionary algorithms? (maybe I can finally use my university degree for something!)
 
 ## Footnotes
 
 [^0]: Lyrics are surely poetry. If I produce the music with a computer, is it computational poetry?
 
 [^1]: Guess what -- I don't even really like poetry that much!
+
+<script>
+  document.querySelectorAll(".eval").forEach(el => el.textContent = eval(el.textContent));
+</script>

@@ -37,6 +37,24 @@
     clear: both;
 }
 
+// Callout: <blockquote class="note">, or a Markdown blockquote followed by {: .note}.
+// A leading <strong> becomes the callout's title, on its own line.
+blockquote.note {
+    border: 1px solid #e5e7eb;
+    background: #f5f6f7;
+    color: $text-color;
+    font-style: normal;
+    letter-spacing: normal;
+    font-size: inherit;
+    padding: 0.75em 1.25em;
+    border-radius: 12px;
+}
+
+blockquote.note > strong:first-child {
+    display: block;
+    margin-bottom: 0.25em;
+}
+
 // AI-written content: minima's default blockquote, in red
 blockquote.ai {
     border-left-color: #fca5a5;

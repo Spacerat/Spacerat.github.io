@@ -1,10 +1,7 @@
 ---
 layout: post
 title: "Computational Poetry"
-date: 2026-11-19
-# Unlisted preview: not on the home page or feed. To publish, move to _posts/ and remove these lines.
-permalink: /preview/computational-poetry-34f940/
-sitemap: false
+date: 2026-11-29
 ---
 
 A few days ago I went to a [computational poetry workshop](https://luma.com/go4cy77h), hosted by Alicia Guo in San Francisco. This post is my write-up and digestion of the class, along with some examples, and the poems I created as part of it and afterwards.

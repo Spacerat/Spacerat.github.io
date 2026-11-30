@@ -4,7 +4,7 @@ title: Projects
 nav: yes
 ---
 
-This is a partial list of personal projects I have worked on. **These are hobby projects, and mostly very old**, and many of them are fairly unpolished, since the purpose of my projects has generally been to experiment with some new idea, programming tool or framework.
+This is a partial list of personal projects I have worked on. **These are hobby projects, and mostly very old**. Many of them are fairly unpolished since the purpose of my projects has generally been to experiment with some new idea, programming tool or framework.
 
 You can find the code for most of these at my [github](https://github.com/Spacerat) page, which is also home to many more projects in various states of disrepair.
 
@@ -27,22 +27,24 @@ You can find the code for most of these at my [github](https://github.com/Space
 - [Automa](https://veryjoe.com/Automa/ "Automa") ([Source](https://github.com/Spacerat/Automa "Automa source")) - Conway’s Game of Life in Javascript.
 - [Meteors](https://veryjoe.com/Meteors/ "Meteors") ([Source](https://github.com/Spacerat/Meteors "Meteors source")) - A not-really-finished game where you bounce meteors into each other.
 
-### Notebooks
+### College Notebooks <small>(2015 - 2016)</small>
 
 - [Algorithms](https://github.com/Spacerat/Algorithms "Algorithms") - Python implementations of linked lists, heaps, hashmaps and A\* search.
 - [Jupyter Notebooks](https://github.com/Spacerat/Jupyter-Notebooks "Jupyter Notebooks") - A collection of personal and academic notes on maths, statistics and machine learning.
 - [Grey Level Difference Method for Texture Classification](https://gist.github.com/Spacerat/beb692e9c64596c2bec5) - The code portion of a presentation for my university Computer Vision course.
 - [Circuit Tree Calculator](https://gist.github.com/Spacerat/9959756 "Circuit Tree Calculator") - An implementation in Python of a simple DSL for representing and calculating properties of electric circuits.
 
-### Mobile and Embedded <span style="font-size: 14px; font-weight: normal;">(source code only)</span>
+### Mobile and Embedded
+
+Source code only:
 
 - [HexKeyboard](https://github.com/Spacerat/HexKeyboard) - (2014) - a musical [Isomorphic Keyboard](https://en.wikipedia.org/wiki/Isomorphic_keyboard) for iOS.
 - [PrimerWare](https://github.com/Spacerat/PrimerWare "PrimerWare") - (2012) - a university project with [John Preston](https://github.com/wcerfgba) for which we wrote games in C for an STMPrimer2.
 - [Arduino-LED-Entertainment-Suite](https://github.com/Spacerat/Arduino-LED-entertainment-suite) - (2012) - A collection of games for an Arduino plugged into an 8x8 LED matrix and some buttons. Unfortunately I have long forgotten how everything was wired together.
 
-### BlitzMax Games
+### BlitzMax Games <small>(pre-2010)</small>
 
-These are little games I wrote using BlitzMax, pre 2010.
+These are little games I wrote using BlitzMax:
 
 - [Mines](/projects/mines.html) A multiplayer minesweeper clone
 - [Shapes](/projects/shapes.html) A Tetris clone

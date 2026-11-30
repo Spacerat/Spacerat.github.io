@@ -55,46 +55,50 @@ blockquote.note > strong:first-child {
     margin-bottom: 0.25em;
 }
 
-// AI-written content: minima's default blockquote, in red
-blockquote.ai {
-    border-left-color: #fca5a5;
-    color: #b91c1c;
-}
-
-// Chip: a small inline pill, e.g. <span class="chip">RiTa</span>
-.chip {
-    display: inline-block;
-    padding: 0.1em 0.6em;
-    border-radius: 999px;
-    background: #f3f4f6;
-    border: 1px solid #e5e7eb;
-    font-size: 0.85em;
-    line-height: 1.4;
-    white-space: nowrap;
-}
-
-// A chip used as a label inside a callout takes on its colour
-blockquote.ai .chip {
-    background: #fee2e2;
-    border-color: #fca5a5;
-    color: #b91c1c;
-    font-weight: 600;
-}
-
-// The output of an .evalBlock code block, inserted after it by the page's script
+// The result box after an .evalBlock code block, added by the page's script:
+// the output, then the buttons below it
 .evalResult {
-    margin-top: -0.75em;
-    background: #fff;
-    border-style: dashed;
+    margin: -0.75em 0 $spacing-unit / 2;
+    padding: 8px 12px;
+    border: 1px dashed $grey-color-light;
+    border-radius: 3px;
 }
 
-.evalResult + button {
-    margin-bottom: $spacing-unit / 2;
+.evalOutput {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
 }
 
-.evalResult::before {
+.evalOutput::before {
     content: "→ ";
     color: $grey-color;
+}
+
+// Output of more than one line starts on the line after the arrow
+.evalOutput.multiline::before {
+    content: "→\A";
+}
+
+.evalButtons {
+    display: flex;
+    gap: 0.5em;
+    margin-top: 0.5em;
+}
+
+// An .evalBlock's code can be edited: hint at that on hover, outline it while editing
+.evalCode {
+    cursor: text;
+}
+
+.evalCode:hover {
+    border-color: #c4c8f0;
+}
+
+.evalCode:focus {
+    outline: 2px solid #c4c8f0;
+    outline-offset: -1px;
 }
 
 // Star Gauge: a 29x29 grid of characters. Rows never wrap; the font shrinks so

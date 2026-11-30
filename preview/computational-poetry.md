@@ -48,7 +48,7 @@ And so, here is my one-syllable poem; the first poem I have written since I wrot
 
 I'm going to say this probably isn't computational poetry (although it's about a computer - haha!), and I'd say the same of Shakespeare's sonnets. I believe that just because you can't draw a bright line, it doesn't mean you can't spot something on one side or the other.
 
-## Generating text
+## Generated text
 
 The final example I'll show from the class is [Crush Choreography, by Rory Green](https://thehtml.review/03/crush-choreography/). This I think is what you'd most expect to see at a computational poetry workshop. We're generating text, it's aleatoric, we're presenting it a little graphically, there's still human creativity. At each step, the reader is presented with two options:
 

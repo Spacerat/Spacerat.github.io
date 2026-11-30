@@ -217,7 +217,7 @@ return RiTa.grammar(rules).expand();
 
 </div>
 
-What do you think? Ask yourself: where exactly is the poetry here -- is there any?
+What do you think? Do you like it? Ask yourself: what exactly is the poetry here?
 
 I encourage you to actually spend a minute playing with this and forming an opinion of your own, before reading on.
 

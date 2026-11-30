@@ -116,7 +116,7 @@ alliterations,
 
 <div class="evalBlock" markdown="1">
 ```js
-`${RiTa.alliterationsSync("bacon", {shuffle: true})}`
+`Bacon,${RiTa.alliterationsSync("bacon", {shuffle: true})}`
 ```
 </div>
 
